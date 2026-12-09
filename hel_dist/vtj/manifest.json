@@ -1,7 +1,7 @@
 {
   "protocol": "melt-vtj/1",
   "package": "@melt-js/comps-vue3-crm",
-  "version": "2026.12.8-2",
+  "version": "2026.12.9-1",
   "library": "MeltCompsVue3Crm",
   "assetsLibrary": "MeltCompsVue3CrmMaterial",
   "components": [
@@ -9,10 +9,9 @@
     "CrmSalesFunnel",
     "CrmLeadScore",
     "CrmFollowTimeline",
-    "CrmSegmentTags",
-    "CrmApp"
+    "CrmSegmentTags"
   ],
-  "material": "9acabc5be62f85ab/material.js",
-  "hel": "9acabc5be62f85ab/hel.js",
-  "umd": "9acabc5be62f85ab/umd.js"
+  "material": "3721a7a0cce7b566/material.js",
+  "hel": "3721a7a0cce7b566/hel.js",
+  "umd": "3721a7a0cce7b566/umd.js"
 }
